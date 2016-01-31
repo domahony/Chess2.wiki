@@ -1,4 +1,4 @@
-Todo
+## Todo
 1. Implement castling for white.
 2. Implement en passant capturing.
 3. Implement pawn promotion.
